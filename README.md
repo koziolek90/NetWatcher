@@ -6,6 +6,20 @@ NetWatcher is a small Android app that keeps an eye on your mobile data and tell
 it is used in a short time. For example: an app downloading an update over mobile data, a video
 playing in the background, or a hotspot you forgot to turn off.
 
+## Screenshots
+
+<p align="center">
+  <img src="docs/screenshots/notification.png" alt="High mobile data usage notification" width="420">
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/status.png" alt="Status screen" width="250">
+  &nbsp;
+  <img src="docs/screenshots/settings.png" alt="Settings screen" width="250">
+  &nbsp;
+  <img src="docs/screenshots/history.png" alt="Alert history screen" width="250">
+</p>
+
 ## Download
 
 **[⬇️ Download NetWatcher 1.0 (APK, 4 MB)](https://github.com/koziolek90/NetWatcher/raw/main/apk/NetWatcher-1.0.apk)**

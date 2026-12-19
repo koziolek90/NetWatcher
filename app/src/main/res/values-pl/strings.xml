@@ -1,0 +1,43 @@
+<resources>
+    <string name="notification_channel_name">Wysokie zużycie danych komórkowych</string>
+    <string name="notification_channel_description">Alerty, gdy w krótkim czasie zużyto dużo danych mobilnych</string>
+    <string name="notification_title">Wysokie zużycie danych mobilnych</string>
+    <string name="notification_text">%1$s MB przesłano przez sieć komórkową w ciągu ostatnich %2$d min. %3$s</string>
+    <string name="notification_wifi_on">Wi-Fi było aktywne w chwili sprawdzenia.</string>
+    <string name="notification_wifi_off">Wi-Fi nie było aktywne w chwili sprawdzenia.</string>
+
+    <string name="nav_status">Status</string>
+    <string name="nav_settings">Ustawienia</string>
+    <string name="nav_history">Historia</string>
+
+    <string name="status_monitoring">Monitorowanie</string>
+    <string name="status_monitoring_on">Pomiar zużycia danych komórkowych w tle</string>
+    <string name="status_monitoring_off">Monitorowanie jest wyłączone</string>
+    <string name="status_last_sample">Ostatni pomiar</string>
+    <string name="status_window_total">Dane komórkowe w ostatnich %1$d min</string>
+    <string name="status_next_run">Następne planowane sprawdzenie</string>
+    <string name="status_last_alert">Ostatni alert</string>
+    <string name="status_mb_value">%1$s MB</string>
+    <string name="status_last_alert_value">%1$s · %2$s MB</string>
+    <string name="status_unknown">Nie zaplanowano</string>
+    <string name="status_counter_unavailable">To urządzenie nie udostępnia statystyk ruchu komórkowego. Nie można mierzyć zużycia.</string>
+    <string name="status_not_realtime">Zużycie jest sprawdzane mniej więcej co %1$d min; Android może opóźniać sprawdzanie, gdy urządzenie jest bezczynne.</string>
+    <string name="status_notifications_denied">Powiadomienia są zablokowane, więc alerty będą widoczne tylko w Historii.</string>
+    <string name="status_open_settings">Otwórz ustawienia</string>
+
+    <string name="settings_threshold">Próg (MB)</string>
+    <string name="settings_window">Okno czasowe (minuty)</string>
+    <string name="settings_interval">Interwał pomiaru (minuty)</string>
+    <string name="settings_error_positive">Wpisz liczbę całkowitą większą od 0</string>
+    <string name="settings_error_interval">Minimum to 1 minuta</string>
+    <string name="settings_battery_warning">Interwały krótsze niż 5 minut częściej wybudzają urządzenie i zużywają więcej baterii. Android może nadal opóźniać pomiary w trybie Doze.</string>
+    <string name="settings_notifications">Powiadomienia o alertach</string>
+    <string name="settings_battery_not_low">Wstrzymaj przy niskim poziomie baterii</string>
+    <string name="settings_save">Zapisz</string>
+    <string name="settings_saved">Zapisano ustawienia</string>
+
+    <string name="history_empty">Brak alertów</string>
+    <string name="history_item_total">%1$s MB w %2$d min</string>
+    <string name="history_wifi_on">Wi-Fi aktywne</string>
+    <string name="history_wifi_off">Wi-Fi nieaktywne</string>
+</resources>

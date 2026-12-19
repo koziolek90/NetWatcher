@@ -1,0 +1,24 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Kotlin 2.x daemon/session data (can contain local paths and error logs)
+.kotlin/
+# Per-user device selection in Android Studio (changes whenever you pick a device)
+/.idea/deploymentTargetSelector.xml
+# Release signing: never commit these
+*.jks
+*.keystore
+keystore.properties

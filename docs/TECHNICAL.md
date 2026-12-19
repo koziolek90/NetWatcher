@@ -51,6 +51,14 @@ export JAVA_HOME="/Applications/Android Studio.app/Contents/jbr/Contents/Home"
 - `src/sharedTest/kotlin` holds the DAO, scheduler and worker tests. They are compiled into both
   `test` (Robolectric, runs in `./gradlew test`) and `androidTest` (device).
 
+### Release build and signing
+
+`./gradlew assembleRelease` signs the APK when `keystore.properties` exists in the project root
+(gitignored). It must define `storeFile`, `storePassword`, `keyAlias` and `keyPassword`. Without
+it, the release APK is built unsigned. Keep the keystore backed up: updates to an installed app must
+be signed with the same key. The published APK lives in `apk/`; bump `versionCode`/`versionName`
+before building a new one.
+
 ## Project layout
 
 ```
